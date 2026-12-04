@@ -1,5 +1,16 @@
 #EXTM3U
 
+
+#EXTINF:-1 tvg-id="" tvg-name="Mi villano favorito (LAT) (2010)" tvg-logo="" group-title="Pedidos",Mi villano favorito 
+http://avefenixtv.com:8080/movie/arielprimousaamigo1/SnG8ZBa9jh/1304325.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mi Villano Favorito 2 (LAT) (2013)" tvg-logo="" group-title="Pedidos",Mi Villano Favorito 2
+http://avefenixtv.com:8080/movie/arielprimousaamigo1/SnG8ZBa9jh/1308418.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mi Villano Favorito 3 (LAT) (2017)" tvg-logo="" group-title="Pedidos",Mi Villano Favorito 3
+http://avefenixtv.com:8080/movie/arielprimousaamigo1/SnG8ZBa9jh/1311417.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mi villano favorito 4 (LAT) (2024)" tvg-logo="" group-title="Pedidos",Mi villano favorito 4
+http://avefenixtv.com:8080/movie/arielprimousaamigo1/SnG8ZBa9jh/1316043.mkv
+
+
 #EXTINF:-1 tvg-id="" tvg-name="La Tormenta" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7hzCmg7a8nb2K3VQtm36E1YehnH.jpg" vod="true" Etiqueta="True" Color="#E11D48" Text="ESTRENO" group-title="→ESTRENOS 2026←",La Tormenta
 http://myultratv.com:8080/movie/968450596tv/ft768psq2/286250.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Masterplan" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pLLvKhqTngUispTyDofvoEDKrxa.jpg" vod="true" Etiqueta="True" Color="#E11D48" Text="ESTRENO" group-title="→ESTRENOS 2026←",Masterplan
