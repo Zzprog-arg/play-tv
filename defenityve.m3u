@@ -670,79 +670,6 @@
     https://edge-live15-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4MTQ4MjQ3Iiwic2lwIjoiMTgxLjExNi4xNzYuMTE1IiwicGF0aCI6Ii9saXZlL2MzZWRzL0RTcG9ydHNfMS9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiODdiZDhkZDA0Nzk1NjgzYyIsInNlc3Npb25faWQiOiI5MzQwOWNhYjJkODhjZTU3YjhkMzc4NGMwY2JjMDZmNi0xNzk3OTc1NDQ2LTYzOSIsImNsaWVudF9pZCI6ImZsb3c6MTI1MzExNC0tZmxvdzoxMjUzMTE0OlAiLCJkZXZpY2VfaWQiOiI5MzQwOWNhYjJkODhjZTU3YjhkMzc4NGMwY2JjMDZmNiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMTA4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.TMqDZg8LJRyeQMucYvBL0EnVfEbEA2nE7nGokPDVK-Ki1JA-bqco2v98G-kPULnAGKBxKafAUkMA50wwynZWiA==/live/c3eds/DSports_1/SA_Live_dash_enc_wl/DSports_1.mpd?ck=eyI4NmQxOTkwNDQyOWY3OGJhZjk4Y2YxZmQ0ODFjNDMwZSI6IjUyMjkxOTc3MzJhOWEzZTEwOTI2NGIyNzJiZDc4MmYyIn0%3D&headers=eyJyZWZlcmVyIjoiaHR0cHM6Ly9wb3J0YWwuYXBwLmZsb3cuY29tLmFyIiwib3JpZ2luIjoiaHR0cHM6Ly9wb3J0YWwuYXBwLmZsb3cuY29tLmFyIn0%3D
 
 
-    LPF Play
-
-    #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s"
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/1.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 1
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/2.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 2
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/3.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 3
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/4.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 4
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/5.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 5
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/6.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 6
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/7.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 7
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/8.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 8
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/9.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 9
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/10.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 10
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/11.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 11
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/12.m3u8
-
-    #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 12
-    #EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-    #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-    https://emitiendoenvivo.com:443/lpf/13.m3u8
-
-    Cine + Series
-    
-    #EXTINF:-1 group-logo="https://i.ibb.co/DfK4Pb5F/Picsart-25-10-27-13-12-26-685.webp"
-
 
 
 
@@ -1485,18 +1412,4 @@
     #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar https://edge-live15-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4MTQ4MjQ3Iiwic2lwIjoiMTgxLjExNi4xNzYuMTE1IiwicGF0aCI6Ii9saXZlL2MzZWRzL0RTcG9ydHNfMS9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiODdiZDhkZDA0Nzk1NjgzYyIsInNlc3Npb25faWQiOiI5MzQwOWNhYjJkODhjZTU3YjhkMzc4NGMwY2JjMDZmNi0xNzk3OTc1NDQ2LTYzOSIsImNsaWVudF9pZCI6ImZsb3c6MTI1MzExNC0tZmxvdzoxMjUzMTE0OlAiLCJkZXZpY2VfaWQiOiI5MzQwOWNhYjJkODhjZTU3YjhkMzc4NGMwY2JjMDZmNiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMTA4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.TMqDZg8LJRyeQMucYvBL0EnVfEbEA2nE7nGokPDVK-Ki1JA-bqco2v98G-kPULnAGKBxKafAUkMA50wwynZWiA==/live/c4eds/NOTICIAS_PY_C4/SA_Live_dash_enc/NOTICIAS_PY_C4.mpd
     
 
-
-#EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://i.postimg.cc/WbsZGtb2/Fondo_Oscuro.png" hora="19:30" group-title="Evento" torneo="Liga profesional de fútbol" Logo-Torneo="https://api.promiedos.com.ar/images/league/hc/1" E1="https://assets.football-logos.cc/logos/argentina/1500x1500/river-plate.1ac01d84.png" E2="https://assets.football-logos.cc/logos/argentina/1500x1500/belgrano.c36ced57.png",River Plate VS Belgrano
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9fb56301bc7687baf0b1a61def9a007a:947d2294ba67256827e8e97f267e71e0
-#KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
-#KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
-https://edge-live15-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4MTQ4MjQ3Iiwic2lwIjoiMTgxLjExNi4xNzYuMTE1IiwicGF0aCI6Ii9saXZlL2MzZWRzL0RTcG9ydHNfMS9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiODdiZDhkZDA0Nzk1NjgzYyIsInNlc3Npb25faWQiOiI5MzQwOWNhYjJkODhjZTU3YjhkMzc4NGMwY2JjMDZmNi0xNzk3OTc1NDQ2LTYzOSIsImNsaWVudF9pZCI6ImZsb3c6MTI1MzExNC0tZmxvdzoxMjUzMTE0OlAiLCJkZXZpY2VfaWQiOiI5MzQwOWNhYjJkODhjZTU3YjhkMzc4NGMwY2JjMDZmNiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMTA4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.TMqDZg8LJRyeQMucYvBL0EnVfEbEA2nE7nGokPDVK-Ki1JA-bqco2v98G-kPULnAGKBxKafAUkMA50wwynZWiA==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc_wl/TNT_Sports_HD.mpd
-
-#EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/160/160/0/0/50191211073985.png" hora="19:30" group-title="Evento" torneo="Liga profesional de fútbol" Logo-Torneo="https://api.promiedos.com.ar/images/league/hc/1" E1="https://assets.football-logos.cc/logos/argentina/1500x1500/river-plate.1ac01d84.png" E2="https://assets.football-logos.cc/logos/argentina/1500x1500/belgrano.c36ced57.png",River Plate VS Belgrano
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"c502892e037a9f34827147b2b24e42cf":"2531bd34bec6c0e8fa4e07aedb261ade"}
-#KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
-#KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
-https://edge-live15-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4MTQ4MjQ3Iiwic2lwIjoiMTgxLjExNi4xNzYuMTE1IiwicGF0aCI6Ii9saXZlL2MzZWRzL0RTcG9ydHNfMS9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiODdiZDhkZDA0Nzk1NjgzYyIsInNlc3Npb25faWQiOiI5MzQwOWNhYjJkODhjZTU3YjhkMzc4NGMwY2JjMDZmNi0xNzk3OTc1NDQ2LTYzOSIsImNsaWVudF9pZCI6ImZsb3c6MTI1MzExNC0tZmxvdzoxMjUzMTE0OlAiLCJkZXZpY2VfaWQiOiI5MzQwOWNhYjJkODhjZTU3YjhkMzc4NGMwY2JjMDZmNiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMTA4Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.TMqDZg8LJRyeQMucYvBL0EnVfEbEA2nE7nGokPDVK-Ki1JA-bqco2v98G-kPULnAGKBxKafAUkMA50wwynZWiA==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc_wl/Fox_Sports_Premiun_HD.mpd
 
